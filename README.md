@@ -1,4 +1,4 @@
-<h2 align="left">Hello there!</h2>
+<h1 align="left">Hello there!</h1>
 
 ###
 
@@ -6,7 +6,7 @@
 
 ###
 
-<h3 align="left">What I use (primarily):</h3>
+<h2 align="left">What I use (primarily):</h2>
 
 ###
 
