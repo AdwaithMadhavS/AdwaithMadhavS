@@ -6,7 +6,16 @@
 
 ###
 
+<h2 align="left">Background:</h2>
+
+###
+
+<p align="left">-CompSci Major currently pursuing BTech. <br>-Developer/Programmer working on AI systems. <br>-Part time Graphic Designer/Cinematographer (3+ yrs) </p>
+
+###
+
 <h2 align="left">What I use (primarily):</h2>
+
 
 ###
 
